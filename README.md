@@ -27,8 +27,18 @@ The player starts at the origin `(0, 0)` and can move **North, South, East, or W
 Clone this repository and navigate into it:
 
 ```bash
-git clone https://github.com/yourusername/gps-tracker.git
-cd gps-tracker
+git clone https://github.com/yourusername/HCI-Examination.git
+cd HCI-Examination
+
+# For windows
+python -m venv .venv
+
+# For Linux or MacOS
+python3 -m venv .venv
+
+# gumawa ng environemnt
+#pumasok sa environment
+
 ```
 
 ---
@@ -38,7 +48,7 @@ cd gps-tracker
 Run the program with:
 
 ```bash
-python gps_tracker.py
+python main.py
 ```
 
 Example session:
